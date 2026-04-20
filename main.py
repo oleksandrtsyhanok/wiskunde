@@ -1,3 +1,6 @@
+# eigenlijk overgeschrijvende van de notebook
+
+
 import torch, numpy as np, pandas as pd
 from torch import tensor
 from fastai.data.transforms import RandomSplitter

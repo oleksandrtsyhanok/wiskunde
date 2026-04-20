@@ -1,3 +1,8 @@
+# hier zit de manuel berekene gradient om die voor de plots uit te halen
+# mijn versie
+# gebruik deze voor ed plots
+
+
 import torch, numpy as np, pandas as pd
 from torch import tensor
 import matplotlib.pyplot as plt
